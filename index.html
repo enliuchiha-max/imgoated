@@ -87,7 +87,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;background:rad
 </style>
 </head>
 <body>
-<audio id="song" src="cancion.mp3" loop preload="auto"></audio>
+<audio id="song" src="cancion.MP3" loop preload="auto"></audio>
 <audio id="songYes" src="acepto.MP3" preload="auto"></audio>
 <canvas id="bg"></canvas><canvas id="fg"></canvas><canvas id="fire"></canvas>
 <div id="veil"></div>
@@ -159,8 +159,8 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;background:rad
 <script>
 /* ======================= CONFIG · EDITA AQUÍ ======================= */
 const CONFIG = {
-  cancion: "cancion.mp3",   // 🎵 tu canción principal
-  cancionAcepto: "acepto.mp3", // 🎵 pedazo de canción al presionar "Acepto"
+  cancion: "cancion.MP3",   // 🎵 tu canción principal
+  cancionAcepto: "acepto.MP3", // 🎵 pedazo de canción al presionar "Acepto"
   volumen: 0.85,
   ojos: "ojos.jpg",         // 👀 la foto de sus ojos
   fotos: ["angie1.jpg","angie2.jpg","angie3.jpg","angie4.jpg"], // 📷 salen de su cabeza
@@ -212,7 +212,7 @@ const line=(c,color,w,d)=>{c.strokeStyle=color;c.lineWidth=w;c.stroke(new Path2D
 const rr=(c,x,y,w,h,r,fill)=>{c.fillStyle=fill;c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.fill()};
 
 const bc=$('bg').getContext('2d'), fc=$('fg').getContext('2d'), xc=$('fire').getContext('2d'), song=$('song');
-const songYes=$("songYes"); if(CONFIG.cancion!=="cancion.mp3") song.src=CONFIG.cancion; if(CONFIG.cancionAcepto!=="acepto.mp3") songYes.src=CONFIG.cancionAcepto;
+const songYes=$("songYes"); if(CONFIG.cancion!=="cancion.MP3") song.src=CONFIG.cancion; if(CONFIG.cancionAcepto!=="acepto.MP3") songYes.src=CONFIG.cancionAcepto;
 let W,H,D, scene='start', fw=false, think=false, gold=false;
 const V={lie:0,light:1,zoom:0,grow:0,bloom:1,wilt:0,warm:0,dim:0};
 let TW=[];
