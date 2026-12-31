@@ -309,7 +309,9 @@ function camera(){
   const scale=baseScale*(1 + V.zoom*0.85);
   const dw=imgW*scale, dh=imgH*scale;
   // Posición base centrada
-  const baseX=(W-dw)/2, baseY=(H-dh)/2;
+  const isPortrait = H > W;
+const baseX = isPortrait ? Math.min(0, Math.max(W - dw, W*0.46 - hx*dw)) : (W-dw)/2;
+const baseY = (H-dh)/2;
   // Al hacer zoom, la cámara se centra suavemente en su cabeza
   const targetX=W*0.5 - hx*dw;
   const targetY=H*0.58 - hy*dh;
